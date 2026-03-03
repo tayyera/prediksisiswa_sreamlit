@@ -1,0 +1,8 @@
+numpy==2.4.0
+pandas==2.3.3
+streamlit
+scikit-learn
+joblib
+base64
+matplotlib
+pip==25.3
